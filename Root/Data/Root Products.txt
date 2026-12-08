@@ -1,10 +1,6 @@
 Root Base Game
 Root Upgrade Kit (if needed)
-The Riverfolk Expansion
-The Underworld Expansion
-The Exiles and Partisans Deck
 The Clockwork Expansion
-The Vagabond Pack
 The Marauder Expansion
 Clockwork Expansion 2
 Riverfolk Hirelings Pack
@@ -14,7 +10,6 @@ Landmarks Pack
 The Homeland Expansion
 The Squire and Disciples Deck
 Homeland Hirelings Pack
-Deluxe Clearing Markers
 Frog Clearing Markers
 Marsh/Gorge Playmat
 Fall/Winter Playmat
