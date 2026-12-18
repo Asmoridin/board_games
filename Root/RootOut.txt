@@ -1,30 +1,33 @@
-Games played: 3
-Overall record: 0-3 (0%)
+Games played: 4
+Overall record: 0-4 (0%)
 
 By your faction
   Woodland Alliance  0-2 (0%)
   Marquise de Cat    0-1 (0%)
+  Vagabond           0-1 (0%)
 
 By player count
   3 players  0-1 (0%)
-  4 players  0-1 (0%)
+  4 players  0-2 (0%)
   5 players  0-1 (0%)
 
 Your record in games with each opponent
+  BK         0-2 (0%), they won 1
   Dan R      0-2 (0%), they won 1
+  Matt S     0-2 (0%), they won 1
   Rob M      0-2 (0%), they won 0
-  BK         0-1 (0%), they won 0
+  Dave T     0-1 (0%), they won 0
   Jesse      0-1 (0%), they won 0
   Kaitlyn R  0-1 (0%), they won 1
   Mark G     0-1 (0%), they won 0
-  Matt S     0-1 (0%), they won 1
 
 Your record against each faction
-  Eyrie Dynasties    0-3 (0%), it won 1
-  Marquise de Cat    0-2 (0%), it won 1
+  Eyrie Dynasties    0-4 (0%), it won 2
+  Marquise de Cat    0-3 (0%), it won 1
   Riverfolk Company  0-2 (0%), it won 1
   Lizard Cult        0-1 (0%), it won 0
   Underground Duchy  0-1 (0%), it won 0
+  Woodland Alliance  0-1 (0%), it won 0
 
 Suggested factions:
 Corvid Conspiracy (played 0 time(s), won 0)

@@ -40,6 +40,9 @@ FACTIONS = [
 
 @dataclass
 class Game:
+    """
+    Data class to fold information about a single game into a single object, for easier processing.
+    """
     my_faction: str
     opponents: list  # [(name, faction), ...]
     winner: str
@@ -82,6 +85,9 @@ def parse_games(path):
 
 
 def record(games):
+    """
+    Calculate the win-loss record for a list of games.
+    """
     wins = sum(game.won for game in games)
     pct = 100 * wins / len(games) if games else 0
     return f"{wins}-{len(games) - wins} ({pct:.0f}%)"
